@@ -10,8 +10,8 @@ The resume is used for job applications, so accuracy matters more than decoratio
 
 ## Primary Files
 
-- `Mayuri_Kulkarni_Resume.tex` is the canonical resume source.
-- `Mayuri_Kulkarni_Resume.pdf` is the rendered resume that should stay in sync with the `.tex` file when rendering is available.
+- `resume.tex` is the canonical resume source.
+- `resume.pdf` is the rendered resume that should stay in sync with the `.tex` file when rendering is available.
 - `README.md` explains the repository for humans.
 - `AGENTS.md` is read by Codex and OpenCode.
 - `CLAUDE.md` is read by Claude Code.
@@ -46,13 +46,13 @@ The resume is used for job applications, so accuracy matters more than decoratio
 If LaTeX is already installed locally, build with:
 
 ```sh
-latexmk -pdf -interaction=nonstopmode Mayuri_Kulkarni_Resume.tex
+latexmk -pdf -interaction=nonstopmode resume.tex
 ```
 
 Clean auxiliary files with:
 
 ```sh
-latexmk -c Mayuri_Kulkarni_Resume.tex
+latexmk -c resume.tex
 ```
 
 If local LaTeX tooling is missing, do not install dependencies. Leave the `.tex` updated and note that Overleaf should be used to render the PDF.

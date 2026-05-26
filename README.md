@@ -4,8 +4,8 @@ This repository contains the public LaTeX source and rendered PDF for Mayuri Kul
 
 ## Files
 
-- `Mayuri_Kulkarni_Resume.tex` - ATS-friendly, one-page LaTeX resume source.
-- `Mayuri_Kulkarni_Resume.pdf` - Rendered resume PDF.
+- `resume.tex` - ATS-friendly, one-page LaTeX resume source.
+- `resume.pdf` - Rendered resume PDF.
 - `AGENTS.md` - Agent instructions for Codex and OpenCode.
 - `CLAUDE.md` - Project memory and instructions for Claude Code.
 
@@ -23,7 +23,7 @@ The resume is designed to compile on Overleaf with a standard TeX Live environme
 For local rendering, if LaTeX is already installed:
 
 ```sh
-latexmk -pdf Mayuri_Kulkarni_Resume.tex
+latexmk -pdf resume.tex
 ```
 
 Generated auxiliary files are intentionally not required for the repository.
