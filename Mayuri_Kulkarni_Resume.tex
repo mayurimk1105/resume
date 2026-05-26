@@ -1,0 +1,116 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[margin=0.5in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{accsupp}
+\usepackage{lmodern}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{fontawesome5}
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+\definecolor{heading}{HTML}{1F2937}
+\definecolor{rulegray}{HTML}{D1D5DB}
+\newcommand{\bodyfont}{\fontsize{10.55pt}{12.15pt}\selectfont}
+\newcommand{\namefont}{\fontsize{14.2pt}{15.6pt}\selectfont}
+\newcommand{\sectionfont}{\fontsize{11.8pt}{13.2pt}\selectfont}
+\newcommand{\entryfont}{\fontsize{10.65pt}{12.15pt}\selectfont}
+\newcommand{\metafont}{\fontsize{10.25pt}{11.8pt}\selectfont}
+\newcommand{\headerfont}{\fontsize{10.6pt}{12pt}\selectfont}
+\newcommand{\contactfont}{\fontsize{10.2pt}{11.8pt}\selectfont}
+
+\input{glyphtounicode}
+\pdfgentounicode=1
+\pdfglyphtounicode{globe}{0020}
+\pdfglyphtounicode{github}{0020}
+\pdfglyphtounicode{linkedin}{0020}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{leftmargin=*, topsep=1pt, itemsep=0pt, parsep=0pt}
+\newcommand{\entrygap}{\vspace{3pt}}
+\newcommand{\rolegap}{\vspace{2pt}}
+
+\titleformat{\section}
+  {\sectionfont\bfseries\color{heading}}
+  {}
+  {0pt}
+  {}
+  [\vspace{1pt}{\color{rulegray}\titlerule}]
+\titlespacing*{\section}{0pt}{9pt}{5pt}
+
+\newcommand{\resumeRole}[4]{
+  {\entryfont\textbf{#1}} \hfill {\metafont #2}\\
+  {\metafont\textit{#3}} \hfill {\metafont\textit{#4}}
+}
+\newcommand{\educationEntry}[4]{
+  {\entryfont\textbf{#1}} \hfill {\metafont #2}\\
+  {\metafont #3} \hfill {\metafont #4}
+}
+\newcommand{\atsIcon}[1]{\BeginAccSupp{method=escape,ActualText={}}#1\EndAccSupp{}}
+\newcommand{\contactItem}[2]{\atsIcon{#1}\hspace{2pt}#2}
+
+\begin{document}
+\bodyfont
+\raggedright
+
+\begin{center}
+  {\namefont \textbf{Mayuri Kulkarni}}\\
+  \vspace{1pt}
+  {\headerfont Backend Developer \textbar{} API Developer \textbar{} Apigee Developer}\\
+  \vspace{2pt}
+  {\contactfont \href{mailto:mayurimk.1105@gmail.com}{mayurimk.1105@gmail.com}\hspace{8pt}\textbar{}\hspace{8pt}+91 7083374013}\\
+  \vspace{2pt}
+  {\contactfont \contactItem{\faGlobe}{\href{https://mayurimk1105.github.io/portfolio/}{Portfolio}} \textbar{}
+  \contactItem{\faGithub}{\href{https://github.com/mayurimk1105}{GitHub}} \textbar{}
+  \contactItem{\faLinkedin}{\href{https://www.linkedin.com/in/mayurimk1105}{LinkedIn}}}
+\end{center}
+
+\section{Professional Summary}
+Backend and API developer with 4+ years of experience building API platforms and backend services across Apigee Edge, Java Spring Boot, REST APIs, and enterprise integration environments. Strong background in API lifecycle management, API gateway migration, secure API design using OAuth 2.0 and JWT, CI/CD automation, observability, and production releases. Experienced in collaborating with QA, backend, platform, and vendor teams to deliver reliable API solutions.
+
+\section{Education}
+\educationEntry{Dr. Babasaheb Ambedkar Technological University, Lonere}{2017 -- 2021}{B.Tech in Computer Science and Engineering}{CGPA: 9.2}
+
+\entrygap
+\educationEntry{Rajarshi Shahu Jr. Science College, Latur}{2015 -- 2017}{Higher Secondary Certificate}{74\%}
+
+\section{Professional Experience}
+\resumeRole{VOIS}{May 2024 -- Present}{Assistant Manager}{}
+\begin{itemize}
+  \item Develop custom Java and JavaScript policies for payload transformation, header manipulation, and dynamic backend routing requirements.
+  \item Build and maintain a Java automation utility that generates 350+ Apigee configuration files, including KVMs, product definitions, and caches, significantly reducing manual setup effort and deployment failures.
+  \item Integrate migration automation with Jenkins scripts to populate environment-specific values across GitHub repositories before deployments.
+  \item Develop internal Spring Boot automation tools to update Apigee target routing, CORS, quota, and spike rate configurations, with containerized deployments to Kubernetes.
+  \item Use OpenTelemetry and Instana traces to investigate API runtime issues and support production troubleshooting.
+\end{itemize}
+
+\rolegap
+\resumeRole{Tata Consultancy Services}{Aug 2021 -- May 2024}{Apigee Developer}{}
+\begin{itemize}
+  \item Contributed to an enterprise API gateway migration of 30+ APIs from IBM API Connect to Apigee Edge, helping transition existing endpoints while preserving functionality.
+  \item Implemented Apigee Edge security controls with Shared Flows and FlowHooks, enforcing Spike Arrest, Quota, and JSON and XML threat protection across exposed API endpoints.
+  \item Implemented OAuth 2.0 and JWT authentication policies to protect API requests and support security and compliance requirements.
+  \item Configured and executed Jenkins deployment jobs for Apigee proxy releases as part of CI/CD automation.
+  \item Coordinated initial production deployment and twice-monthly Apigee proxy releases with QA and backend teams.
+  \item Validated authentication flows, payload handling, and error responses through functional API testing in Postman before release.
+\end{itemize}
+
+\section{Achievements}
+\begin{itemize}
+  \item Google Cloud Certified Professional Cloud DevOps Engineer.
+  \item Google Cloud Certified Associate Cloud Engineer.
+  \item Built backend automation for API platform configuration updates using Java, Spring Boot, Jenkins, GitHub repositories, and Kubernetes.
+\end{itemize}
+
+\section{Technical Skills}
+\textbf{Languages:} Java, JavaScript\\
+\textbf{Backend \& APIs:} REST APIs, Microservices, Spring Boot, Apigee Edge, API Gateway, OpenAPI 3.0, Swagger\\
+\textbf{Security:} OAuth 2.0, JWT, Spike Arrest, Quota, JSON and XML Threat Protection\\
+\textbf{DevOps \& Tools:} Git, GitHub, Jenkins, CI/CD, Kubernetes, Google Cloud Platform, Postman, JMeter\\
+\textbf{Observability:} OpenTelemetry, Instana
+
+\end{document}
